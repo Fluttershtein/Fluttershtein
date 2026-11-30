@@ -1,56 +1,52 @@
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/breakdown-hero-dark.svg">
-  <img alt="Otajonov Muhammadanasxon: Aspiring Software Engineer focused on Flutter development. I build cross-platform mobile applications and explore new te. A visual-effects shot breakdown: a city with one tower for every day of the last year, as tall as that day was busy, shown as wireframe, clay, normals and depth passes and then the final sunset beauty pass, with the name as the title. 34 contributions on 10 active days." src="./assets/breakdown-hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
+  <img alt="Otajonov Muhammadanasxon: Aspiring Software Engineer focused on Flutter development. I build cross-platform mobile applications and explore new te. Cinematic title card: a black hole whose accretion disk is drawn from 34 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
 </picture>
 </p>
 
 <p align="center"><b>Otajonov Muhammadanasxon</b> · Aspiring Software Engineer focused on Flutter development. I build cross-platform mobile applications and explore new te</p>
 <p align="center"><a href="mailto:anasbekotajonov129@gmail.com"><img src="./assets/links/email.svg" alt="anasbekotajonov129@gmail.com" height="28"></a> <a href="https://www.instagram.com/atajanovvv.a7"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a> <a href="https://www.tiktok.com/@tanjiromlbb1"><img src="./assets/links/tiktok.svg" alt="TikTok" height="28"></a> <a href="https://www.youtube.com/@tanjiromlbb1"><img src="./assets/links/youtube.svg" alt="YouTube" height="28"></a> <a href="https://discord.gg/tanjiromlbb1"><img src="./assets/links/discord.svg" alt="Discord" height="28"></a> <a href="https://t.me/atajanovic"><img src="./assets/links/telegram.svg" alt="Telegram" height="28"></a> <a href="https://steamcommunity.com/id/tanjirmlbb1"><img src="./assets/links/steam.svg" alt="Steam" height="28"></a></p>
 
-**Logline.** I build mobile applications with Flutter and Dart, focusing on clean code, practical solutions, and smooth user experiences. I enjoy turning ideas into working products, exploring new technologies, and improving my skills through real-world projects. Currently studying Computer Science at PDP University and working towards becoming a professional Flutter Developer.
+> **Mission brief.** I build mobile applications with Flutter and Dart, focusing on clean code, practical solutions, and smooth user experiences. I enjoy turning ideas into working products, exploring new technologies, and improving my skills through real-world projects. Currently studying Computer Science at PDP University and working towards becoming a professional Flutter Developer.
+>
+> **Current objective.** Building Flutter applications, exploring Dart, and turning creative ideas into practical mobile experiences.
 
-**In production:** Building Flutter applications, exploring Dart, and turning creative ideas into practical mobile experiences.
-
-#### Comp script
+#### Telemetry
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/breakdown-script-dark.svg">
-  <img alt="Comp script: the last year is the background plate, frames 1001 to 1365, with adapter, bridge, builder, factory merged over it, then graded, written out as v010 and viewed. Render log: 34 contributions on 10 active days, longest streak 2 days, longest break 167 days, peak day November 20 with 7, 1 followers, 0 stars, on GitHub since 2025. Languages: JavaScript 52%, Dart 35%, C++ 4%, CMake 4%, CSS 3%, HTML 2%." src="./assets/breakdown-script-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
+  <img alt="Mission telemetry for Horizon I: 1 years on GitHub, 34 contributions in the last 12 months, 10 active days, longest streak 2 days, 0 stars, 1 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
 <details>
-<summary><sub>Reading the breakdown</sub></summary>
+<summary><sub>Reading the instruments</sub></summary>
 
-- **The shot:** one tower per day of the last 12 months and one row per week, laid out like the contribution calendar (Sunday on the left). A tower is as tall as that day was busy, relative to your busiest day. This week is nearest the camera; the oldest week recedes toward the sun.
-- **The passes:** wireframe, clay, normals and depth are the render passes a CG artist checks before a shot goes out. The hero wipes through them to the final beauty pass, the way a breakdown reel does.
-- **The timeline:** one frame per day, from frame 1001 (where shots start) to 1365. Bar heights are daily contributions, and the diamond marks your busiest day.
-- **Comp script:** the year is the background plate. Featured repositories are Read nodes merged over it, each with a material preview in its language colour. The result is graded, then written out as version v010: one version for every active day.
-- **Colour chart:** language share by bytes across public repositories, above a grey ramp.
-- **The end card:** an on-set lighting reference kit, with a grey ball, a chrome ball reflecting the shot's sunset and a colour chart.
+- **Accretion disk:** one particle per day of the last year; brighter and closer to the hole means a busier day. Inner rings orbit faster, as they would around a real black hole.
+- **Orbit:** contributions per month, plotted as a closed trajectory; the beacon marks the busiest month.
+- **Spectral composition:** language share by bytes across public repositories.
+- **Light theme:** rendered as a photographic negative, the way astronomical survey plates were printed.
 
-<sub>Artwork: original animated SVG, generated by README Templates · template: Breakdown. Motion stops if your system asks for reduced motion.</sub>
+<sub>Artwork: original animated SVG, generated by README Templates · template: Singularity. Motion stops if your system asks for reduced motion.</sub>
 
 </details>
 
-#### Credits
+#### Flight log
 
-- **[adapter](https://github.com/Fluttershtein/adapter)**  
+- `MSN-01` **[adapter](https://github.com/Fluttershtein/adapter)**  
   <sub>Dart</sub>
-- **[bridge](https://github.com/Fluttershtein/bridge)**  
+- `MSN-02` **[bridge](https://github.com/Fluttershtein/bridge)**  
   <sub>Dart</sub>
-- **[builder](https://github.com/Fluttershtein/builder)**  
+- `MSN-03` **[builder](https://github.com/Fluttershtein/builder)**  
   <sub>Dart</sub>
-- **[factory](https://github.com/Fluttershtein/factory)**  
+- `MSN-04` **[factory](https://github.com/Fluttershtein/factory)**  
   <sub>Dart</sub>
-
-**Toolkit:** JavaScript · Dart · C++ · CMake
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/breakdown-end-dark.svg">
-  <img alt="End card: an on-set lighting reference kit, with a grey ball, a chrome ball and a colour chart. Thanks for watching." src="./assets/breakdown-end-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-end-dark.svg">
+  <img alt="End of transmission. See you on the other side." src="./assets/singularity-end-light.svg" width="100%">
 </picture>
 </p>
